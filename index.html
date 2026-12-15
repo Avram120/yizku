@@ -436,6 +436,15 @@ footer .credit{margin-top:18px;padding-top:12px;border-top:1px solid rgba(255,25
 #s1 .cta{margin-top:30px}
 @media (min-width:700px){#s1 .tag{font-size:24px}#s1 .name{font-size:18px}#s1 .wrap{padding-top:60px;padding-bottom:70px}}
 
+/* כותרת עם הדגשה בבורדו, הפסוק עבר לחלק של הרב וובר */
+#s1 .name{margin-top:6px}
+#s1 h1{margin-top:20px}
+#s1 h1 .hl{display:inline-block;background:var(--bord);color:#fff;padding:0 14px 4px;border-radius:6px;box-shadow:0 6px 20px rgba(0,0,0,.3);margin-top:6px}
+#s4 .verse4{font-family:'Frank Ruhl Libre',serif;font-size:26px;font-weight:900;color:var(--gold-l);text-align:center;margin:0 auto 30px;line-height:1.4}
+#s4 .verse4 span{display:block;font-size:.7em;font-weight:400;color:#efe6d3;margin-top:4px}
+#s4 .verse4:after{content:"";display:block;width:120px;height:2px;margin:22px auto 0;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+@media (min-width:700px){#s4 .verse4{font-size:34px}}
+
 /* rav messer form restyle */
 .rm-form .multytext{display:none!important}
 .rm-form,.rm-form *{font-family:'Assistant',sans-serif!important}
@@ -457,9 +466,8 @@ footer .credit{margin-top:18px;padding-top:12px;border-top:1px solid rgba(255,25
 <section id="s1" class="dark">
   <div class="slides" role="img" aria-label="תמונות מכנס מעצבים עתיד"><i><img src="img/slide1.jpg" alt=""></i><i><img src="img/slide2.jpg" alt=""></i><i><img src="img/slide3.jpg" alt=""></i><i><img src="img/slide4.jpg" alt=""></i><i><img src="img/slide5.jpg" alt=""></i><i><img src="img/slide6.jpg" alt=""></i></div>
   <div class="wrap">
-    <p class="tag">"ולימדתם אותם את בניכם" <span>נאמר לאבא, והמלמד הוא שליחו.</span></p>
     <p class="name"><b>יזכו לגדלו</b> · סדרת שיעורי הנחייה לאבות</p>
-    <h1>איך מכינים את הבן <br class="m">ללמוד מתוך עצמו<em>ולא רק מחייבים אותו ללמוד</em></h1>
+    <h1>איך מכינים את הבן <br class="m"><span class="hl">ללמוד מתוך עצמו</span><em>ולא רק מחייבים אותו ללמוד</em></h1>
     <div class="cta"><a class="btn" href="#s14">אני רוצה לשריין מקום בסדרת השיעורים</a><small>נפתחת ביום רביעי, כ' בטבת · מחזור ראשון · 30 מקומות בלבד</small></div>
   </div>
 </section>
@@ -491,6 +499,7 @@ footer .credit{margin-top:18px;padding-top:12px;border-top:1px solid rgba(255,25
 
 <section id="s4" class="dark">
   <div class="wrap">
+    <p class="verse4">"ולימדתם אותם את בניכם"<span>נאמר לאבא, והמלמד הוא שליחו.</span></p>
     <p class="intro">ומאיפה מתחילים?<br><b>הרה"ג ר' ישעיהו וובר שליט"א:</b></p>
     <blockquote class="quote">האבא לא אמור לחייב אותו ללמוד, אלא להכין אותו ללמוד.</blockquote>
     <div class="idea">
