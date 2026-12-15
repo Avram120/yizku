@@ -390,6 +390,20 @@ footer .credit{margin-top:18px;padding-top:12px;border-top:1px solid rgba(255,25
 @media (prefers-reduced-motion:reduce){#s1 .slides i:first-child{opacity:1}}
 @media (min-width:700px){#s1 .slides{height:640px}#s1 .wrap{padding-top:90px}}
 
+/* היררכיית כותרות בפתיחה: הכותרת היא העוגן, הפסוק פותח אותה */
+#s1 .verse .v{font-size:34px;font-weight:700;letter-spacing:.5px;margin:12px 0 6px}
+#s1 .verse .vs{font-size:19px;margin-bottom:12px;opacity:.92}
+#s1 h1{font-size:36px;line-height:1.15;text-wrap:balance;margin-top:22px}
+#s1 h1 em{font-size:.6em;font-weight:500;line-height:1.35;margin-top:12px;letter-spacing:.2px}
+#s1 h1 em:before{content:"";display:block;width:56px;height:2px;margin:0 auto 12px;background:var(--gold-l);opacity:.7}
+#s1 .sub{margin-top:18px;opacity:.9}
+#s1 .slides:before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse 70% 60% at 50% 45%,rgba(19,34,54,.55),transparent 75%)}
+@media (min-width:700px){
+  #s1 .verse .v{font-size:42px}
+  #s1 .verse .vs{font-size:22px}
+  #s1 h1{font-size:58px}
+}
+
 /* rav messer form restyle */
 .rm-form .multytext{display:none!important}
 .rm-form,.rm-form *{font-family:'Assistant',sans-serif!important}
