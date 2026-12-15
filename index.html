@@ -454,6 +454,36 @@ footer .credit{margin-top:18px;padding-top:12px;border-top:1px solid rgba(255,25
 #s4 .fp{display:block;width:170px;height:auto;margin:0 auto 18px;-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 72%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 72%,transparent 100%)}
 @media (min-width:700px){#s1 .brand b{font-size:54px}#s1 .brand span{font-size:18px}#s4 .fp{width:220px}}
 
+/* פתיחה: שאלה מתחלפת על פס בורדו (כמו בפלייר), ואז התשובה */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#s1 .wrap{padding-bottom:0}
+#s1 .qband{position:relative;z-index:1;margin-top:26px;background:linear-gradient(to left,#6e1f2b,#8c2d3c 50%,#6e1f2b);border-top:3px solid var(--gold);border-bottom:3px solid var(--gold);padding:14px 18px;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+#s1 .ask{margin:0 auto;max-width:900px;font-family:'Frank Ruhl Libre',serif;font-weight:900;font-size:24px;line-height:1.3;color:#fff;min-height:2.6em;display:flex;align-items:center;justify-content:center}
+#s1 .ask .tw{white-space:pre-wrap}
+#s1 .ask .caret{display:inline-block;width:3px;height:1em;background:var(--gold-l);margin-inline-start:6px;animation:blink 1s steps(1) infinite;flex:0 0 3px}
+@keyframes blink{50%{opacity:0}}
+#s1 .wrap2{padding-top:26px;padding-bottom:54px}
+#s1 .wrap2 h1{margin-top:0}
+#s1 .wrap2 h1 em{font-size:1em;margin-top:8px}
+#s1 .wrap2 h1 em:before{display:none}
+#s4 .fprow{display:flex;flex-direction:column;align-items:center;gap:6px;margin:0 auto 30px}
+#s4 .fprow .fp{margin:0}
+#s4 .fptxt{font-family:'Frank Ruhl Libre',serif;font-weight:900;font-size:28px;line-height:1.25;color:#fff;text-align:center;margin:0}
+#s4 .fptxt em{display:block;font-style:normal;color:var(--gold-l)}
+@media (min-width:700px){
+  #s1 .ask{font-size:36px}
+  #s1 .qband{margin-top:34px}
+  #s4 .fprow{flex-direction:row;justify-content:center;gap:36px}
+  #s4 .fptxt{font-size:40px;text-align:right}
+}
+@media (prefers-reduced-motion:reduce){#s1 .ask .caret{animation:none}}
+
+#s1 .wrap{padding-top:26px}
+#s1 .qband{margin-top:20px;padding:10px 18px}
+#s1 .wrap2{padding-top:20px;padding-bottom:44px}
+#s1 .cta{margin-top:22px}
+@media (min-width:700px){#s1 .wrap{padding-top:30px}#s1 .wrap2 h1{font-size:46px}#s1 .qband{margin-top:24px}#s1 .wrap2{padding-top:22px}}
+
 /* rav messer form restyle */
 .rm-form .multytext{display:none!important}
 .rm-form,.rm-form *{font-family:'Assistant',sans-serif!important}
@@ -476,7 +506,13 @@ footer .credit{margin-top:18px;padding-top:12px;border-top:1px solid rgba(255,25
   <div class="slides" role="img" aria-label="תמונות מכנס מעצבים עתיד"><i><img src="img/slide1.jpg" alt=""></i><i><img src="img/slide2.jpg" alt=""></i><i><img src="img/slide3.jpg" alt=""></i><i><img src="img/slide4.jpg" alt=""></i><i><img src="img/slide5.jpg" alt=""></i><i><img src="img/slide6.jpg" alt=""></i></div>
   <div class="wrap">
     <p class="brand"><b>יזכו לגדלו</b><span>סדרת שיעורי הנחייה לאבות</span></p>
-    <h1>איך מגדלים בן <br class="m">שיש לו חשק ללמוד<em>בלי להכריח אותו</em></h1>
+  </div>
+  <div class="qband">
+    <p class="sr">איך מגדלים בן שיש לו חשק ללמוד, בלי להכריח אותו?</p>
+    <p class="ask" aria-hidden="true"><span class="tw" id="tw">איך מגדלים בן שיש לו חשק ללמוד, בלי להכריח אותו?</span><span class="caret"></span></p>
+  </div>
+  <div class="wrap wrap2">
+    <h1>יש דברים שאף מלמד <br class="m">לא יכול לתת לבן שלך.<em>רק אתה.</em></h1>
     <div class="cta"><a class="btn" href="#s14">אני רוצה לשריין מקום בסדרת השיעורים</a><small>נפתחת ביום רביעי, כ' בטבת · מחזור ראשון · 30 מקומות בלבד</small></div>
   </div>
 </section>
@@ -501,7 +537,10 @@ footer .credit{margin-top:18px;padding-top:12px;border-top:1px solid rgba(255,25
 
 <section id="s4" class="dark">
   <div class="wrap">
-    <img class="fp" src="img/fingerprint.jpg" alt="אבא ובנו לומדים יחד, בתוך טביעת אצבע" width="376" height="590" loading="lazy">
+    <div class="fprow">
+      <img class="fp" src="img/fingerprint.jpg" alt="אבא ובנו לומדים יחד, בתוך טביעת אצבע" width="376" height="590" loading="lazy">
+      <p class="fptxt">טביעת האצבע שלך עליו.<em>לכל החיים.</em></p>
+    </div>
     <p class="verse4">"ולימדתם אותם את בניכם"<span>נאמר לאבא, והמלמד הוא שליחו.</span></p>
     <p class="intro">ומאיפה מתחילים?<br><b>הרה"ג ר' ישעיהו וובר שליט"א:</b></p>
     <blockquote class="quote">האבא לא אמור לחייב אותו ללמוד, אלא להכין אותו ללמוד.</blockquote>
@@ -650,6 +689,10 @@ els.forEach(function(e){e.classList.add('fx')});
 document.querySelectorAll('.gains,.pl-row,.ravs').forEach(function(g){[].forEach.call(g.children,function(c,i){c.style.transitionDelay=(i*0.12)+'s'})});
 var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:0.08});
 els.forEach(function(e){io.observe(e)});})();</script>
+<script>(function(){var el=document.getElementById('tw');if(!el||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var qs=["איך מגדלים בן שיש לו חשק ללמוד, בלי להכריח אותו?","רוצה שיאהב ללמוד, ולא רק שילמד?","איך בונים סמכות, בלי לאבד את הקשר?","רוצה שיידע שהוא יכול לבוא אליך עם כל דבר?","רואה בו כוחות גדולים, ומחפש איך להוציא אותם?","מתי לדחוף, ומתי לתת לו זמן?"];
+var i=0,pos=qs[0].length,del=true;function tick(){if(del){pos--;el.textContent=qs[i].slice(0,pos);if(pos<=0){del=false;i=(i+1)%qs.length;return setTimeout(tick,350)}return setTimeout(tick,18)}
+pos++;el.textContent=qs[i].slice(0,pos);if(pos>=qs[i].length){del=true;return setTimeout(tick,2800)}setTimeout(tick,45)}setTimeout(tick,3200)})();</script>
 </body>
 
 </html>
