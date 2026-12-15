@@ -489,6 +489,15 @@ footer .credit{margin-top:18px;padding-top:12px;border-top:1px solid rgba(255,25
 #s1 .ask{color:#e0566f;text-shadow:0 2px 6px rgba(0,0,0,.7),0 0 22px rgba(0,0,0,.55)}
 #s1 .ask .caret{background:#e0566f}
 
+/* בס"ד, לוגו קטן, בורדו חזק יותר עם זהב */
+#s1 .wrap:first-of-type{position:relative}
+#s1 .bsd{position:absolute;z-index:3;top:10px;right:16px;font-size:13px;color:#efe6d3;opacity:.85}
+#s1 .malogo{display:block;width:96px;height:auto;margin:0 auto 14px;filter:drop-shadow(0 2px 8px rgba(0,0,0,.5))}
+#s1 .ask{color:#f03a58;text-shadow:0 2px 4px rgba(0,0,0,.85),0 0 24px rgba(0,0,0,.6)}
+#s1 .ask .g{color:var(--gold-l)}
+#s1 .ask .caret{background:var(--gold-l)}
+@media (min-width:700px){#s1 .malogo{width:120px}#s1 .bsd{top:12px;right:24px;font-size:14px}}
+
 /* rav messer form restyle */
 .rm-form .multytext{display:none!important}
 .rm-form,.rm-form *{font-family:'Assistant',sans-serif!important}
@@ -508,17 +517,19 @@ footer .credit{margin-top:18px;padding-top:12px;border-top:1px solid rgba(255,25
 
 
 <section id="s1" class="dark">
+  <span class="bsd">בס"ד</span>
   <div class="slides" role="img" aria-label="תמונות מכנס מעצבים עתיד"><i><img src="img/slide1.jpg" alt=""></i><i><img src="img/slide2.jpg" alt=""></i><i><img src="img/slide3.jpg" alt=""></i><i><img src="img/slide4.jpg" alt=""></i><i><img src="img/slide5.jpg" alt=""></i><i><img src="img/slide6.jpg" alt=""></i></div>
   <div class="wrap">
+    <img class="malogo" src="img/logo-white.png" alt="משנת אהרן · בית מדרש לחינוך" width="520" height="316">
     <p class="brand"><b>יזכו לגדלו</b><span>סדרת שיעורי הנחייה לאבות</span></p>
   </div>
   <div class="qband">
     <p class="sr">איך מגדלים בן שיש לו חשק ללמוד, בלי להכריח אותו?</p>
-    <p class="ask" aria-hidden="true"><span class="tw" id="tw">איך מגדלים בן שיש לו חשק ללמוד, בלי להכריח אותו?</span><span class="caret"></span></p>
+    <p class="ask" aria-hidden="true"><span class="tw" id="tw">איך מגדלים בן שיש לו חשק ללמוד,<span class="g"> בלי להכריח אותו?</span></span><span class="caret"></span></p>
   </div>
   <div class="wrap wrap2">
     <h1>יש דברים שאף מלמד <br class="m">לא יכול לתת לבן שלך.<em>רק אתה.</em></h1>
-    <div class="cta"><a class="btn" href="#s14">אני רוצה לשריין מקום בסדרת השיעורים</a><small>נפתחת ביום רביעי, כ' בטבת · מחזור ראשון · 30 מקומות בלבד</small></div>
+    <div class="cta"><a class="btn" href="#s14">אני רוצה לשריין מקום בסדרת השיעורים</a><small>מחזור ראשון · מוגבל ל-30 מקומות</small></div>
   </div>
 </section>
 
@@ -696,8 +707,8 @@ var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isInter
 els.forEach(function(e){io.observe(e)});})();</script>
 <script>(function(){var el=document.getElementById('tw');if(!el||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 var qs=["איך מגדלים בן שיש לו חשק ללמוד, בלי להכריח אותו?","רוצה שיאהב ללמוד, ולא רק שילמד?","איך בונים סמכות, בלי לאבד את הקשר?","רוצה שיידע שהוא יכול לבוא אליך עם כל דבר?","רואה בו כוחות גדולים, ומחפש איך להוציא אותם?","מתי לדחוף, ומתי לתת לו זמן?"];
-var i=0,pos=qs[0].length,del=true;function tick(){if(del){pos--;el.textContent=qs[i].slice(0,pos);if(pos<=0){del=false;i=(i+1)%qs.length;return setTimeout(tick,350)}return setTimeout(tick,18)}
-pos++;el.textContent=qs[i].slice(0,pos);if(pos>=qs[i].length){del=true;return setTimeout(tick,2800)}setTimeout(tick,45)}setTimeout(tick,3200)})();</script>
+var i=0,pos=qs[0].length,del=true;function show(s){var k=s.indexOf(', ');if(k<0){el.textContent=s;return}el.textContent='';el.appendChild(document.createTextNode(s.slice(0,k+1)));var g=document.createElement('span');g.className='g';g.textContent=s.slice(k+1);el.appendChild(g)}show(qs[0]);function tick(){if(del){pos--;show(qs[i].slice(0,pos));if(pos<=0){del=false;i=(i+1)%qs.length;return setTimeout(tick,350)}return setTimeout(tick,18)}
+pos++;show(qs[i].slice(0,pos));if(pos>=qs[i].length){del=true;return setTimeout(tick,2800)}setTimeout(tick,45)}setTimeout(tick,3200)})();</script>
 </body>
 
 </html>
