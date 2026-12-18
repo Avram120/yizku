@@ -120,6 +120,11 @@ b{font-weight:800}
 .now{font-family:'Frank Ruhl Libre',serif;font-size:58px;font-weight:900;color:var(--gold-l);line-height:1.1;margin-top:6px}
 .now small{font-size:24px}
 .pay{font-size:18px;color:#e9e2d2;margin-top:6px}
+.valuebox{max-width:600px;margin:26px auto 4px;background:rgba(255,255,255,.06);border:1px solid rgba(201,162,90,.45);border-radius:14px;padding:20px 22px 8px;text-align:right}
+.valuebox p{font-size:17px;line-height:1.75;color:#e6ebf2;margin:0 0 12px}
+.valuebox b{color:var(--gold-l)}
+.valuebox .vtotal{border-top:1px solid rgba(201,162,90,.35);padding-top:12px;color:#fff}
+@media (min-width:700px){.valuebox p{font-size:18px}}
 .why{max-width:560px;margin:24px auto 0;color:#dfe4ec;font-size:17px}
 .seatswhy{font-size:16px;color:#e9e2d2;margin:12px auto 0;max-width:420px;line-height:1.6}
 .seats{display:inline-block;margin-top:20px;border:1px solid var(--gold);color:var(--gold-l);border-radius:20px;padding:6px 18px;font-weight:700;font-size:16px}
@@ -360,7 +365,8 @@ html{scroll-behavior:smooth}
 .pl-plus{font-size:30px;font-weight:300;color:var(--gold-d);line-height:1}
 .pl-note{display:inline-block;font-size:17px;color:var(--ink);margin-top:20px;line-height:1.6;background:#fff;border:1px solid var(--gold);border-radius:12px;padding:10px 18px;max-width:640px}.pl-note b{color:var(--bord)}
 @media(min-width:760px){.gains{grid-template-columns:repeat(4,1fr)}.pl-row{flex-direction:row;justify-content:center;align-items:flex-start;gap:10px}.pl-item{flex-direction:column;min-width:0;width:190px;gap:8px}.pl-plus{margin-top:10px}.pl-item span{text-align:center}}
-.flow3{margin:16px 0 8px;border-right:3px solid var(--gold);padding-right:18px}
+.flow3{margin:22px 0 10px;background:#fff;border:1px solid var(--line);border-right:5px solid var(--gold);border-radius:14px;padding:20px 22px 8px;box-shadow:0 6px 22px rgba(27,46,71,.07)}
+.flow3 .f3lead{font-weight:800;color:var(--navy);margin-bottom:14px}
 .note7{margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-size:17px;line-height:1.7;color:var(--ink)}
 .flow3 p{font-size:19px;line-height:1.7;margin:0 0 12px;color:var(--ink)}
 .mk{font-weight:900;color:var(--navy);background:linear-gradient(transparent 55%,#f1dca3 55%);padding:0 3px}
@@ -374,6 +380,7 @@ html{scroll-behavior:smooth}
 .stages small{display:block;color:var(--gold-l);font-weight:700;font-size:14px;margin-bottom:2px}
 .stages b{display:block;font-family:'Frank Ruhl Libre',serif;font-size:34px;font-weight:900;color:var(--gold-l);line-height:1.15}
 .stages span{display:block;font-size:18px;color:#e6ebf2;margin-top:6px;line-height:1.5}
+.stages span strong{color:var(--gold-l);font-weight:800}
 .stages em{display:block;font-style:normal;font-weight:800;font-size:17px;color:#fff;margin-top:4px;letter-spacing:.02em}
 .stages small span{display:inline;font-size:inherit;color:inherit;margin:0}
 #s6r{background:var(--navy);color:#fff}
@@ -564,8 +571,8 @@ html{scroll-behavior:smooth}
     <h2>אתה רוצה לעשות את הטוב ביותר בשביל הבן שלך</h2>
     <p>אבל לא תמיד ברור מה עובר עליו. הוא חוזר מהתלמוד תורה, אתה שואל איך היה, והוא עונה "בסדר".<br>ומה באמת עבר עליו היום? קשה לדעת.</p>
     <p>וכשמתעורר קושי, מתחילות ההתלבטויות: לדחוף או לתת זמן? להציב גבול או להתאזר בסבלנות?</p>
-    <p>ברגעים כאלה, רובנו עושים את אותם שלושה דברים:</p>
     <div class="flow3">
+      <p class="f3lead">ברגעים כאלה, רובנו עושים את אותם שלושה דברים:</p>
       <p>קודם כול, <span class="mk">מחכים</span>. אולי זה יעבור מעצמו.</p>
       <p>כשזה לא עובר, <span class="mk">מגיבים</span>: שיחה, הסבר, ולפעמים דרישה. וזה מחזיק עד הפעם הבאה.</p>
       <p>ובסוף, <span class="mk">מחפשים עצה</span>: הרצאה, מאמר, התייעצות. אבל כל אחד אומר משהו אחר.</p>
@@ -578,20 +585,19 @@ html{scroll-behavior:smooth}
 
 <section id="s4" class="dark">
   <div class="wrap">
-    <p class="verse4">"ולימדתם אותם את בניכם"<span>נאמר לאבא, והמלמד הוא שליחו.</span></p>
-    <p class="intro">ומאיפה מתחילים?<br><b>הרה"ג ר' ישעיהו וובר שליט"א:</b></p>
+    <p class="verse4">"ולימדתם אותם את בניכם"<span>התורה מטילה את החינוך על האבא, והמלמד הוא השליח שלו.</span></p>
+    <p class="intro">אז אם התפקיד הוא שלך, מאיפה מתחילים?<br>על כך אמר <b>הרה"ג ר' ישעיהו וובר שליט"א</b> משפט אחד:</p>
     <blockquote class="quote">האבא לא אמור לחייב אותו ללמוד, אלא להכין אותו ללמוד.</blockquote>
     <div class="idea">
-      <h2>המשפט הזה הופך את הסדר</h2>
-      <p class="lead4">אנחנו רגילים לחשוב שהתפקיד שלנו הוא לחייב.<br>אבל כדי להכין, <span class="uline">צריך קודם להכיר</span>.<br>והרב וובר שליט"א מונה שלושה תחומים שכל אבא יכול ללמוד לראות אצל בנו:</p>
+      <p class="lead4">רובנו רגילים לחשוב שהתפקיד שלנו הוא לחייב: לדרוש, להזכיר ולבדוק.<br>אבל אם התפקיד הוא להכין, אז קודם כול <span class="uline">צריך להכיר את הבן</span>, כי אי אפשר להכין מישהו שאתה לא באמת מכיר.<br>ולכן הרב מלמד לשים לב לשלושה דברים אצל הבן:</p>
       <div class="dom3 zig">
         <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h3M8 17h6"/></svg></i><b>הקצב והארגון</b><span>איך הבן מתארגן, איך הוא מתמקד, ואיך הוא מתכנן.</span></div>
         <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></i><b>הכוחות השכליים</b><span>איך הוא מבין, איך הוא חושב, ואיך הוא זוכר.</span></div>
         <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></i><b>העולם הרגשי</b><span>מה מצב הרוח שלו, מה מתסכל אותו, ואיך הוא מתמודד.</span></div>
       </div>
-      <p class="lead4">וכשאבא מכיר את שלושת התחומים ויודע מה לעשות בכל אחד מהם,<br>אמר הרב וובר שליט"א, <b>"הילד שלו מתחיל להתפתח נכון"</b>:</p>
+      <p class="lead4">וכשאבא כבר רואה את שלושת הדברים האלה, ויודע מה לעשות בכל אחד מהם,<br>אז, כדבריו, <b>"הילד שלו מתחיל להתפתח נכון"</b>:</p>
       <div class="grow"><span>בהתמדה</span><span>באהבת התורה</span><span>בחשק ללמוד</span></div>
-      <p class="lead4">ואין כאן הבטחה לניסים. כמו שהרב וובר שליט"א אמר:</p>
+      <p class="lead4">וזה לא קורה בדרך נס, אלא בעבודה נכונה לאורך זמן. כמו שהוא עצמו אמר:</p>
       <blockquote class="quote2 light">"אני לא מדבר פה על ניסים. אני מדבר על דרך הטבע."</blockquote>
     </div>
   </div>
@@ -605,9 +611,9 @@ html{scroll-behavior:smooth}
       <div class="tag">סדרת שיעורי הנחייה לאבות · משנת אהרן · חורף תשפ"ז</div>
     </div>
     <div class="stages">
-      <div><b>לגדלו</b><em>להכיר את הבן</em><span>קודם, לפני שמתקנים, לומדים להבין את הבן.</span></div>
-      <div><b>לחנכו</b><em>להוביל אותו</em><span>אחר כך, כשאתה מכיר אותו, אתה מתחיל להוביל.</span></div>
-      <div><b>לחכמו</b><em>להכין אותו ללמוד</em><span>ובסוף, מכינים אותו עד שהוא לומד מתוך עצמו.</span></div>
+      <div><b>לגדלו</b><em>להכיר את הבן</em><span>בשלב הראשון, עוד לפני שמתקנים משהו, לומדים להבין את הבן: איך הוא מתארגן, איך הוא חושב ומה עובר עליו. <strong>כך אתה מפסיק לנחש, ומתחיל לראות.</strong></span></div>
+      <div><b>לחנכו</b><em>להוביל אותו</em><span>וכשאתה כבר מכיר אותו, לומדים להוביל: מתי להתערב ומתי לתת לו זמן, ואיך לעבוד יד ביד עם המלמד. <strong>כך אתה מפסיק רק להגיב, ומתחיל להוביל.</strong></span></div>
+      <div><b>לחכמו</b><em>להכין אותו ללמוד</em><span>ובשלב האחרון מכינים אותו ללמוד, עד שהחשק ללמוד הוא שלו. <strong>כך אתה כבר לא צריך לדחוף.</strong></span></div>
     </div>
   </div>
 </section>
@@ -619,7 +625,7 @@ html{scroll-behavior:smooth}
       <div class="rv"><img src="img/weber-solo.jpg" alt="הרה&quot;ג ר' ישעיהו וובר שליט&quot;א בכנס מעצבים עתיד"><h3>הרה"ג ר' ישעיהו וובר שליט"א</h3><p>מייסד שיטת הרב וובר</p></div>
       <div class="rv"><img src="img/fischer.jpg" alt="הרב יוסף פישר שליט&quot;א בכנס מעצבים עתיד"><h3>הרב יוסף פישר שליט"א</h3><p>מנהל תלמוד תורה "כנסת אהרן" ועומד בראש בית המדרש לחינוך "משנת אהרן"</p></div>
     </div>
-    <p class="evening">בכל ערב, <b>הרב וובר שליט"א מעביר שיעור של ארבעים דקות</b>.<br>אחרי הפסקה קצרה, <b>הרב פישר שליט"א מוביל עשרים דקות של שו"ת למעשה</b>:<br>איך מיישמים בבית את מה שנלמד, ומה עושים במה שקורה אצלך.</p>
+    <p class="evening">בכל ערב <b>הרב וובר מעביר שיעור</b>,<br>ואחרי הפסקה קצרה <b>הרב פישר מוביל שו"ת למעשה</b>: איך מיישמים בבית את מה שנלמד.</p>
   </div>
 </section>
 
@@ -632,7 +638,7 @@ html{scroll-behavior:smooth}
     </div>
     <div class="plus4">
       <p class="pl-lead">ובכל שבוע מחכים לך:</p>
-      <div class="pl-row"><div class="pl-item"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5a2 2 0 0 1 2-2h5a2 2 0 0 1 2 2v16a2 2 0 0 0-2-2H3zM21 5a2 2 0 0 0-2-2h-5a2 2 0 0 0-2 2v16a2 2 0 0 1 2-2h7z"/></svg></i><span>שיעור עם הרב וובר שליט"א</span></div><div class="pl-plus">+</div><div class="pl-item"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M10 10a2 2 0 1 1 2.8 1.8c-.5.3-.8.7-.8 1.2M12 16h.01"/></svg></i><span>שו"ת למעשה עם הרב פישר שליט"א</span></div><div class="pl-plus">+</div><div class="pl-item"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg></i><span>הקלטה של המפגש, בווידאו ובאודיו</span></div><div class="pl-plus">+</div><div class="pl-item"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h6"/></svg></i><span>סיכום כתוב</span></div></div>
+      <div class="pl-row"><div class="pl-item"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5a2 2 0 0 1 2-2h5a2 2 0 0 1 2 2v16a2 2 0 0 0-2-2H3zM21 5a2 2 0 0 0-2-2h-5a2 2 0 0 0-2 2v16a2 2 0 0 1 2-2h7z"/></svg></i><span>שיעור עם הרב וובר</span></div><div class="pl-plus">+</div><div class="pl-item"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M10 10a2 2 0 1 1 2.8 1.8c-.5.3-.8.7-.8 1.2M12 16h.01"/></svg></i><span>שו"ת למעשה עם הרב פישר</span></div><div class="pl-plus">+</div><div class="pl-item"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg></i><span>הקלטה של המפגש, בווידאו ובאודיו</span></div><div class="pl-plus">+</div><div class="pl-item"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h6"/></svg></i><span>סיכום כתוב</span></div></div>
       <p class="pl-note">כך <b>שום דבר לא הולך לאיבוד</b>: אפשר לחזור על העיקר בזמן שנוח לך, בצפייה או בשמיעה, ולהשלים ערב שלא הצלחת להגיע אליו.</p>
     </div>
   </div>
@@ -653,6 +659,11 @@ html{scroll-behavior:smooth}
     <p class="why">זה המחזור הראשון של הסדרה, ואנחנו רוצים שהאבות שהיו בכנס, ואבות נוספים מבית שמש, יוכלו להמשיך את מה שהתחיל שם.<br>לכן, <span class="uline">רק במחזור הזה</span>:</p>
     <div class="now">950 <small>ש"ח</small></div>
     <div class="pay">עד 6 תשלומים · פחות מ-80 ש"ח לערב</div>
+    <div class="valuebox">
+      <p>ומה מקבלים בסכום הזה? <b>12 ערבים של שיעור ושו"ת למעשה</b>, ועל כל ערב גם <b>הקלטה וסיכום כתוב</b>, כך שאפשר לחזור על החומר ולהשלים ערב שפספסת.</p>
+      <p>ומה חוסכים? קודם כול <b>550 ש"ח</b> מהמחיר הרגיל של הסדרה. אבל בעיקר חוסכים את הניסוי והטעייה: במקום לחפש עצה בכל פעם מחדש ולשמוע מכל אחד משהו אחר, יש לך <b>דרך אחת מסודרת</b>, ושו"ת שבועי שמלווה אותך ביישום בבית.</p>
+      <p class="vtotal">וההשקעה שלך בסך הכול: <b>ערב רביעי אחד בשבוע</b>, משעה <span dir="ltr">21:20</span> עד <span dir="ltr">22:30</span>, ו-<b>950 ש"ח לכל הסדרה</b>.</p>
+    </div>
     <div class="seal" aria-label="מוגבל ל-30 משתתפים בלבד">
       <svg viewBox="0 0 200 200" aria-hidden="true"><g class="spin"><text x="100" y="27" transform="rotate(0.00 100 100)">מ</text><text x="100" y="27" transform="rotate(-5.14 100 100)">ו</text><text x="100" y="27" transform="rotate(-10.29 100 100)">ג</text><text x="100" y="27" transform="rotate(-15.43 100 100)">ב</text><text x="100" y="27" transform="rotate(-20.57 100 100)">ל</text><text x="100" y="27" transform="rotate(-30.86 100 100)">ל</text><text x="100" y="27" transform="rotate(-36.00 100 100)">-</text><text x="100" y="27" transform="rotate(-41.14 100 100)">0</text><text x="100" y="27" transform="rotate(-46.29 100 100)">3</text><text x="100" y="27" transform="rotate(-56.57 100 100)">מ</text><text x="100" y="27" transform="rotate(-61.71 100 100)">ש</text><text x="100" y="27" transform="rotate(-66.86 100 100)">ת</text><text x="100" y="27" transform="rotate(-72.00 100 100)">ת</text><text x="100" y="27" transform="rotate(-77.14 100 100)">פ</text><text x="100" y="27" transform="rotate(-82.29 100 100)">י</text><text x="100" y="27" transform="rotate(-87.43 100 100)">ם</text><text x="100" y="27" transform="rotate(-97.71 100 100)">•</text><text x="100" y="27" transform="rotate(-108.00 100 100)">מ</text><text x="100" y="27" transform="rotate(-113.14 100 100)">ח</text><text x="100" y="27" transform="rotate(-118.29 100 100)">ז</text><text x="100" y="27" transform="rotate(-123.43 100 100)">ו</text><text x="100" y="27" transform="rotate(-128.57 100 100)">ר</text><text x="100" y="27" transform="rotate(-138.86 100 100)">ר</text><text x="100" y="27" transform="rotate(-144.00 100 100)">א</text><text x="100" y="27" transform="rotate(-149.14 100 100)">ש</text><text x="100" y="27" transform="rotate(-154.29 100 100)">ו</text><text x="100" y="27" transform="rotate(-159.43 100 100)">ן</text><text x="100" y="27" transform="rotate(-169.71 100 100)">•</text><text x="100" y="27" transform="rotate(-180.00 100 100)">מ</text><text x="100" y="27" transform="rotate(-185.14 100 100)">ו</text><text x="100" y="27" transform="rotate(-190.29 100 100)">ג</text><text x="100" y="27" transform="rotate(-195.43 100 100)">ב</text><text x="100" y="27" transform="rotate(-200.57 100 100)">ל</text><text x="100" y="27" transform="rotate(-210.86 100 100)">ל</text><text x="100" y="27" transform="rotate(-216.00 100 100)">-</text><text x="100" y="27" transform="rotate(-221.14 100 100)">0</text><text x="100" y="27" transform="rotate(-226.29 100 100)">3</text><text x="100" y="27" transform="rotate(-236.57 100 100)">מ</text><text x="100" y="27" transform="rotate(-241.71 100 100)">ש</text><text x="100" y="27" transform="rotate(-246.86 100 100)">ת</text><text x="100" y="27" transform="rotate(-252.00 100 100)">ת</text><text x="100" y="27" transform="rotate(-257.14 100 100)">פ</text><text x="100" y="27" transform="rotate(-262.29 100 100)">י</text><text x="100" y="27" transform="rotate(-267.43 100 100)">ם</text><text x="100" y="27" transform="rotate(-277.71 100 100)">•</text><text x="100" y="27" transform="rotate(-288.00 100 100)">מ</text><text x="100" y="27" transform="rotate(-293.14 100 100)">ח</text><text x="100" y="27" transform="rotate(-298.29 100 100)">ז</text><text x="100" y="27" transform="rotate(-303.43 100 100)">ו</text><text x="100" y="27" transform="rotate(-308.57 100 100)">ר</text><text x="100" y="27" transform="rotate(-318.86 100 100)">ר</text><text x="100" y="27" transform="rotate(-324.00 100 100)">א</text><text x="100" y="27" transform="rotate(-329.14 100 100)">ש</text><text x="100" y="27" transform="rotate(-334.29 100 100)">ו</text><text x="100" y="27" transform="rotate(-339.43 100 100)">ן</text><text x="100" y="27" transform="rotate(-349.71 100 100)">•</text></g>
         <circle cx="100" cy="100" r="58" class="core"/>
@@ -682,7 +693,6 @@ html{scroll-behavior:smooth}
 <section id="s13b">
   <div class="wrap center">
     <p class="last">כל מה שצריך לעשות עכשיו: להשאיר שם, טלפון ומייל,<br>ולשריין מקום במחזור הראשון של <b>"יזכו לגדלו"</b>.</p>
-    <p class="last2">סדרה ששווה 1,500 ש"ח, עכשיו ב-950 ש"ח בלבד, ורק ל-30 אבות.</p>
   </div>
 </section>
 
